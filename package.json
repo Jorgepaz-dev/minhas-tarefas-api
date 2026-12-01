@@ -1,0 +1,21 @@
+{
+  "name": "minhas-tarefas-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API REST do sistema Minhas Tarefas (Node.js + Express + Supabase), pronta para a Vercel.",
+  "type": "commonjs",
+  "main": "src/app.js",
+  "scripts": {
+    "dev": "node --watch src/app.js",
+    "start": "node src/app.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.0",
+    "express": "^5.3.0"
+  }
+}
